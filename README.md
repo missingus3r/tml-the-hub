@@ -19,6 +19,15 @@ Tiny Moon Labs es un laboratorio chico, en Montevideo, que construye productos d
 |:-:|---|---|---|---|
 | <img src="assets/friday-logo.png" alt="" width="48" height="48"> | **Friday** | Un asistente personal que trabaja de día y de noche sobre Claude Code y te habla por Telegram. | [friday-showcase](https://github.com/missingus3r/friday-showcase) | [Conocer a Friday](https://missingus3r.github.io/friday-showcase/) |
 | <img src="assets/capsule-mark.svg" alt="" width="48" height="48"> | **Capsule** | Una red libre y descentralizada para mandar archivos y publicar sitios, sin cuenta y sin pedir permiso. | [CAPSULE](https://github.com/missingus3r/CAPSULE) | [Conocer Capsule](https://missingus3r.github.io/CAPSULE/) |
+
+## AlphaSuite
+
+Apps livianas, todas con el mismo diseño: las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS. Viven en `alphasuite/`. AlphaMarkets, AlphaSavings y AlphaHouse también son parte de la suite, pero su código todavía no es público: están en [el sitio](https://tinymoonlabs.com/#alphasuite).
+
+| | App | Qué es | Código | Sitio |
+|:-:|---|---|---|---|
+| <img src="assets/alphaterm.png" alt="" width="48" height="48"> | **AlphaTerm** | Una terminal para Windows y Linux pensada para trabajar con varios agentes de IA a la vez. | [AlphaTerm](https://github.com/missingus3r/AlphaTerm) | — |
+| <img src="assets/alphadisk.png" alt="" width="48" height="48"> | **AlphaDisk** | Búsqueda de archivos instantánea y uso de disco para Windows y Linux, en una sola ventana. | [AlphaDisk](https://github.com/missingus3r/AlphaDisk) | — |
 | <img src="assets/alphatube.svg" alt="" width="48" height="48"> | **AlphaTube** | YouTube en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado. | [alphatube](https://github.com/missingus3r/alphatube) | — |
 | <img src="assets/alphadisney.svg" alt="" width="48" height="48"> | **AlphaDisney** | Disney+ en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado. | [alphadisney](https://github.com/missingus3r/alphadisney) | — |
 
@@ -52,6 +61,6 @@ git submodule update --remote
 ## Sumar un producto
 
 1. Agregarlo como submódulo: `git submodule add https://github.com/missingus3r/<repo>.git productos/<nombre>`
-   (o en `taller/<nombre>` si todavía es una demo).
-2. Poner su logo en `assets/` y sumar una fila a la tabla de **Productos** (o de **En el taller**).
+   (en `alphasuite/<nombre>` si es una app Alpha, o en `taller/<nombre>` si todavía es una demo).
+2. Poner su logo en `assets/` y sumar una fila a la tabla de **Productos** (o de **AlphaSuite**, o de **En el taller**).
 3. Commit y push.

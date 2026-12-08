@@ -4,11 +4,11 @@
 [submodule "productos/capsule"]
 	path = productos/capsule
 	url = https://github.com/missingus3r/CAPSULE.git
-[submodule "productos/alphatube"]
-	path = productos/alphatube
+[submodule "alphasuite/alphatube"]
+	path = alphasuite/alphatube
 	url = https://github.com/missingus3r/alphatube.git
-[submodule "productos/alphadisney"]
-	path = productos/alphadisney
+[submodule "alphasuite/alphadisney"]
+	path = alphasuite/alphadisney
 	url = https://github.com/missingus3r/alphadisney.git
 [submodule "taller/archivo-en-vidrio"]
 	path = taller/archivo-en-vidrio
@@ -16,3 +16,9 @@
 [submodule "taller/mano-bionica"]
 	path = taller/mano-bionica
 	url = https://github.com/missingus3r/mano-bionica.git
+[submodule "alphasuite/alphaterm"]
+	path = alphasuite/alphaterm
+	url = https://github.com/missingus3r/AlphaTerm.git
+[submodule "alphasuite/alphadisk"]
+	path = alphasuite/alphadisk
+	url = https://github.com/missingus3r/AlphaDisk.git
