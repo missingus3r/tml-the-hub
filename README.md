@@ -22,12 +22,14 @@ Tiny Moon Labs es un laboratorio chico, en Montevideo, que construye productos d
 
 ## AlphaSuite
 
-Apps livianas, todas con el mismo diseño: las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS. Viven en `alphasuite/`. AlphaMarkets, AlphaSavings y AlphaHouse también son parte de la suite, pero su código todavía no es público: están en [el sitio](https://tinymoonlabs.com/#alphasuite).
+Apps livianas, todas con el mismo diseño: las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS. Viven en `alphasuite/`. AlphaHouse también es parte de la suite, pero su código es privado, y AlphaSavings para Windows está en camino: están en [el sitio](https://tinymoonlabs.com/#alphasuite).
 
 | | App | Qué es | Código | Sitio |
 |:-:|---|---|---|---|
 | <img src="assets/alphaterm.png" alt="" width="48" height="48"> | **AlphaTerm** | Una terminal para Windows y Linux pensada para trabajar con varios agentes de IA a la vez. | [AlphaTerm](https://github.com/missingus3r/AlphaTerm) | — |
 | <img src="assets/alphadisk.png" alt="" width="48" height="48"> | **AlphaDisk** | Búsqueda de archivos instantánea y uso de disco para Windows y Linux, en una sola ventana. | [AlphaDisk](https://github.com/missingus3r/AlphaDisk) | — |
+| <img src="assets/alphamarkets.png" alt="" width="48" height="48"> | **AlphaMarkets** | Cripto, acciones, metales y monedas en tiempo real para Windows, en widgets que se mueven y se agrandan. | [alphamarkets](https://github.com/missingus3r/alphamarkets) | — |
+| <img src="assets/alphasavings.png" alt="" width="48" height="48"> | **AlphaSavings** | Cuentas de ahorro, plazos fijos, inversiones y metas en pesos y dólares, sincronizadas con tu propia base. Android ya; Windows en camino. | [alphasavings-android](https://github.com/missingus3r/alphasavings-android) | — |
 | <img src="assets/alphatube.svg" alt="" width="48" height="48"> | **AlphaTube** | YouTube en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado. | [alphatube](https://github.com/missingus3r/alphatube) | — |
 | <img src="assets/alphadisney.svg" alt="" width="48" height="48"> | **AlphaDisney** | Disney+ en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado. | [alphadisney](https://github.com/missingus3r/alphadisney) | — |
 

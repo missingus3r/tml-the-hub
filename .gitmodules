@@ -22,3 +22,9 @@
 [submodule "alphasuite/alphadisk"]
 	path = alphasuite/alphadisk
 	url = https://github.com/missingus3r/AlphaDisk.git
+[submodule "alphasuite/alphamarkets"]
+	path = alphasuite/alphamarkets
+	url = https://github.com/missingus3r/alphamarkets.git
+[submodule "alphasuite/alphasavings-android"]
+	path = alphasuite/alphasavings-android
+	url = https://github.com/missingus3r/alphasavings-android.git
