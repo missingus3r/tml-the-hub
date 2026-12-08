@@ -28,3 +28,6 @@
 [submodule "alphasuite/alphasavings-android"]
 	path = alphasuite/alphasavings-android
 	url = https://github.com/missingus3r/alphasavings-android.git
+[submodule "alphasuite/alphasavings"]
+	path = alphasuite/alphasavings
+	url = https://github.com/missingus3r/alphasavings.git
