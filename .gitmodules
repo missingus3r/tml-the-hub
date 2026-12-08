@@ -4,12 +4,12 @@
 [submodule "productos/capsule"]
 	path = productos/capsule
 	url = https://github.com/missingus3r/CAPSULE.git
-[submodule "productos/aa-tube"]
-	path = productos/aa-tube
-	url = https://github.com/missingus3r/aa-tube.git
-[submodule "productos/aa-disney"]
-	path = productos/aa-disney
-	url = https://github.com/missingus3r/aa-disney.git
+[submodule "productos/alphatube"]
+	path = productos/alphatube
+	url = https://github.com/missingus3r/alphatube.git
+[submodule "productos/alphadisney"]
+	path = productos/alphadisney
+	url = https://github.com/missingus3r/alphadisney.git
 [submodule "taller/archivo-en-vidrio"]
 	path = taller/archivo-en-vidrio
 	url = https://github.com/missingus3r/archivo-en-vidrio.git
