@@ -31,3 +31,6 @@
 [submodule "alphasuite/alphasavings"]
 	path = alphasuite/alphasavings
 	url = https://github.com/missingus3r/alphasavings.git
+[submodule "alphasuite/alphahouse"]
+	path = alphasuite/alphahouse
+	url = https://github.com/missingus3r/AlphaHouse.git
